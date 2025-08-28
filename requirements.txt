@@ -1,0 +1,3 @@
+phonenumbers>=8.12.0
+pympesa>=1.0.0
+django>=3.2
