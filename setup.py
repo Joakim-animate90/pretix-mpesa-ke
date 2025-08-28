@@ -29,8 +29,8 @@ setup(
     description='Adds safaricom mpesa payments to pretix',
     long_description=long_description,
     url='https://github.com/enyachoke/pretix-mpesa',
-    author='Emmanuel Nyachoke',
-    author_email='achachiez@gmail.com',
+    author='Joakim Bwire',
+    author_email='joakim.bwire@gmail.com',
     license='Apache Software License',
 
     install_requires=['phonenumbers','pympesa'],
