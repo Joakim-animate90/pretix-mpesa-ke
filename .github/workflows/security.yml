@@ -34,7 +34,7 @@ jobs:
         bandit -r pretix_mpesa/ -f json -o bandit-report.json || echo "Bandit scan completed"
 
     - name: Upload security scan results
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       if: always()
       with:
         name: security-reports
