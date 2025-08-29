@@ -25,7 +25,7 @@ cmdclass = {
 
 setup(
     name='pretix_mpesa',
-    version='1.0.3',
+    version='1.0.4',
     description='Adds safaricom mpesa payments to pretix',
     long_description=long_description,
     url='https://github.com/enyachoke/pretix-mpesa',

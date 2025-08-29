@@ -4,7 +4,7 @@ from i18nfield.strings import LazyI18nString
 
 from pretix.base.signals import register_payment_providers 
 from pretix.presale.signals import contact_form_fields
-from django.utils.translation import ugettext_lazy as _
+from django.utils.translation import gettext_lazy as _
 from django import forms
 
 

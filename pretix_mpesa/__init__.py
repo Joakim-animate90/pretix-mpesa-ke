@@ -1,5 +1,5 @@
 from django.apps import AppConfig
-from django.utils.translation import ugettext_lazy
+from django.utils.translation import gettext_lazy
 
 
 class PluginApp(AppConfig):
@@ -7,9 +7,9 @@ class PluginApp(AppConfig):
     verbose_name = 'Mpesa mobile payments'
 
     class PretixPluginMeta:
-        name = ugettext_lazy('Mpesa mobile payments')
+        name = gettext_lazy('Mpesa mobile payments')
         author = 'Emmanuel Nyachoke'
-        description = ugettext_lazy('Adds safaricom mpesa payments to pretix')
+        description = gettext_lazy('Adds safaricom mpesa payments to pretix')
         visible = True
         version = '1.0.0'
 

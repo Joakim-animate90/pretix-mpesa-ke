@@ -9,7 +9,7 @@ from django import forms
 from django.contrib import messages
 from django.core import signing
 from django.template.loader import get_template
-from django.utils.translation import ugettext as __, ugettext_lazy as _
+from django.utils.translation import gettext as __, gettext_lazy as _
 from django.utils.functional import cached_property
 from collections import OrderedDict
 from django.http import HttpRequest
