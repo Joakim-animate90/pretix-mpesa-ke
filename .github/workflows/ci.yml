@@ -70,7 +70,7 @@ jobs:
       run: python -m build --no-isolation
 
     - name: Upload build artifacts
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
         name: dist
         path: dist/
